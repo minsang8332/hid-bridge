@@ -1,0 +1,56 @@
+# CubeIDE / Eclipse local workspace and debug sessions
+/.workspace/
+.metadata/
+.recommenders/
+.externalToolBuilders/
+RemoteSystemsTempFiles/
+*.launch
+*.jlink
+*.svd.tmp
+.mxproject
+
+# Keep .project, .cproject, .ioc and the shared UTF-8 preference.
+.settings/*
+!.settings/org.eclipse.core.resources.prefs
+
+# Compiler and linker output
+Debug/
+Release/
+build/
+cmake-build-*/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.lst
+*.axf
+*.srec
+
+# Local editors, logs and backup files
+.vscode/
+.vs/
+.idea/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.local
+*.key
+*.pfx
+*.p12
+/backups/
+/.workspace-build/

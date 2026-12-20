@@ -1,0 +1,7 @@
+﻿cmake_minimum_required(VERSION 3.20)
+project(HIDBridgeTests C)
+enable_testing()
+add_executable(keyboard_test keyboard_test.c ../firmware/Core/Src/keyboard.c)
+target_include_directories(keyboard_test PRIVATE ../firmware/Core/Inc)
+target_compile_features(keyboard_test PRIVATE c_std_11)
+add_test(NAME keyboard COMMAND keyboard_test)
